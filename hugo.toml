@@ -1,0 +1,36 @@
+baseURL = 'https://mikoleosho.github.io/'
+locale = 'en-us'
+title = "MiKole's Blog"
+theme='terminal'
+
+enableRobotsTXT=true
+buildDrafts=false
+buildFuture=false
+buildExpired=false
+publishDir='docs'
+
+[minify]
+disableXML=true
+minifyOutput=true
+
+[[menu.main]]
+identifier="about"
+name="About"
+url="/about"
+weight=10 
+[params.logo]
+logoText="MiKole's Blog"
+logoHomeLink="/"
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Posts"
+  url = "/posts/"
+  weight = 5
+[markup.goldmark.renderer]
+  unsafe = true
+[[menu.main]]
+  identifier = "projects"
+  name = "Projects"
+  url = "/projects/"
+  weight = 7
