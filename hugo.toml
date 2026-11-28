@@ -34,3 +34,5 @@ logoHomeLink="/"
   name = "Projects"
   url = "/projects/"
   weight = 7
+[params]
+  centerTheme = true
