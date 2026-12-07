@@ -11,7 +11,7 @@ description = ""
 showFullContent = false
 readingTime = false
 hideComments = false
-draft=true
+draft=false 
 +++
 
 We’re wrapping up our first semester at Penn, and I decided this would be a great first post: a recap. This was a good learning experience; I definitely matured a lot. In hindsight, I regret not taking any general credits. I took all major specific courses, which only made things even more challenging. 
