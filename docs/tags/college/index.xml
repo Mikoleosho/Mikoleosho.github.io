@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>College on MiKole&#39;s Blog</title>
+		<link>http://localhost:1313/tags/college/</link>
+		<description>Recent content in College on MiKole&#39;s Blog</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 28 Nov 2026 12:28:38 -0600</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/college/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>My First Post: First Semester at Penn</title>
+				<link>http://localhost:1313/posts/my-first-post/</link>
+				<pubDate>Sat, 28 Nov 2026 12:28:38 -0600</pubDate>
+				<guid>http://localhost:1313/posts/my-first-post/</guid>
+				<description>&lt;p&gt;We’re wrapping up our first semester at Penn, and I decided this would be a great first post: a recap. This was a good learning experience; I definitely matured a lot. In hindsight, I regret not taking any general credits. I took all major specific courses, which only made things even more challenging.&lt;/p&gt;&#xA;&lt;p&gt;Being a D1 athlete only gave me less time to work with a challenging schedule. I had to learn how to properly block out my day and study more efficiently.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
